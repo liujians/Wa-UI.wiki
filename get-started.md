@@ -2,4 +2,4 @@
 
 用import将wa-ui.wxss引入全局
 
-![](../tree/master/image/show/get_started.png)
+![](https://github.com/liujians/weapp-ui/blob/master/image/show/get_started.png)
