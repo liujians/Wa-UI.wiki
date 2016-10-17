@@ -8,6 +8,5 @@ Welcome to the weapp-ui wiki!
 * [basic](basic)
 * [list](list)
 * [button](button)
-* [button-color](button-color)
 * [input](input)
 * [grid](grid)
