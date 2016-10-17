@@ -46,3 +46,5 @@ wa-ui提供了很多公用class来使用
 	    <view class="padding-half">padding-half</view>
 	    <view class="space"></view>
     </view>
+
+![basic](https://github.com/liujians/weapp-ui/blob/master/image/show/basic.png)
