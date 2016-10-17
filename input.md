@@ -2,6 +2,9 @@ input目前有两种布局模式
 
 一种层叠 一种同行
 
+![input](https://github.com/liujians/weapp-ui/blob/master/image/show/input.png)
+
+
     <view>
       <view class="space">input-stacked</view>
       <view class="wa-input-stacked">
