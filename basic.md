@@ -1,17 +1,12 @@
 ###basic
-wa-ui提供了很多通用class来使用
+wa-ui提供了很多公用class来使用
 <pre>
-<code>
-<view>
-    <view class="title text-center">basic</view>
-    <view class="text-left">text-left</view>
-    <view class="text-center">text-center</view>
-    <view class="text-right">text-right</view>
-    <view class="title">title</view>
-    <view class="border-basic">border-basic</view>
-    <view class="padding">padding</view>
-    <view class="padding-half">padding-half</view>
-    <view class="space"></view>
-</view>
-</code>
+text-left
+text-center
+text-right
+title
+border-basic
+padding
+padding-half
+space
 </pre>
