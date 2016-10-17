@@ -10,3 +10,4 @@ padding
 padding-half
 space
 </pre>
+`<view></view>`
