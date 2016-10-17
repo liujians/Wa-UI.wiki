@@ -4,6 +4,8 @@ row是一个容器
 
 col可以将row分成多列
 
+![grid](https://github.com/liujians/weapp-ui/blob/master/image/show/grid.png)
+
 
     <view>
       <view class="wa-row">
