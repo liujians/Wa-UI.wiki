@@ -1,6 +1,6 @@
 ###basic
 wa-ui提供了很多通用class来使用
-<code>
+<pre>
 <view>
     <view class="title text-center">basic</view>
     <view class="text-left">text-left</view>
@@ -12,4 +12,4 @@ wa-ui提供了很多通用class来使用
     <view class="padding-half">padding-half</view>
     <view class="space"></view>
 </view>
-</code>
+</pre>
