@@ -2,4 +2,4 @@
 
 用import将wa-ui.wxss引入全局
 
-![](../../image/show/get_started.png)
+![](/image/show/get_started.png)
