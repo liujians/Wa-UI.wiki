@@ -20,7 +20,10 @@ block的button是占据整行的
 
 
 button 有六种颜色可供选择
+
 ![button-color](https://github.com/liujians/weapp-ui/blob/master/image/show/button-color.png)
+
+
     <view>
 	    <view class="title text-center">button-color</view>
 	    <view class="title">button color</view>
