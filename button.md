@@ -17,3 +17,17 @@ block的button是占据整行的
 	    <view class="title">button block</view>
 	    <view><button class="wa-button wa-button-block">wa-button-block</button></view>
     </view>
+
+
+button 有六种颜色可供选择
+![button-color](https://github.com/liujians/weapp-ui/blob/master/image/show/button-color.png)
+    <view>
+	    <view class="title text-center">button-color</view>
+	    <view class="title">button color</view>
+	    <view><button class="wa-button wa-button-positive">wa-button-positive</button></view>
+	    <view><button class="wa-button wa-button-success">wa-button-success</button></view>
+	    <view><button class="wa-button wa-button-info">wa-button-info</button></view>
+	    <view><button class="wa-button wa-button-warning">wa-button-warning</button></view>
+	    <view><button class="wa-button wa-button-danger">wa-button-danger</button></view>
+	    <view><button class="wa-button wa-button-dark">wa-button-dark</button></view>
+    </view>
