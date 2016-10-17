@@ -29,5 +29,5 @@ list 列表，用于将信息以列表的结构显示在页面上
       </view>
     </view>
 
-
+![list](https://github.com/liujians/weapp-ui/blob/master/image/show/list.png)
 
