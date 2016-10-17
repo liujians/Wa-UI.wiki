@@ -4,6 +4,8 @@ outline是button的一种背景色透明的展示方式
 
 block的button是占据整行的
 
+![button](https://github.com/liujians/weapp-ui/blob/master/image/show/button.png)
+
     <view>
     	<view class="title text-center">button</view>
     	<view class="title">button size</view>
