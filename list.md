@@ -2,6 +2,8 @@ list 列表，用于将信息以列表的结构显示在页面上
 
 目前列表项有普通，头像，圆头像，左缩略图和右缩略图几种展示方式，list下由列表项wa-item和它的子容器组成
 
+![list](https://github.com/liujians/weapp-ui/blob/master/image/show/list.png)
+
     
     <view class="wa-list">
       <view class="wa-item">
@@ -29,5 +31,5 @@ list 列表，用于将信息以列表的结构显示在页面上
       </view>
     </view>
 
-![list](https://github.com/liujians/weapp-ui/blob/master/image/show/list.png)
+
 
