@@ -1,41 +1,33 @@
-`list` 列表，用于将信息以列表的结构显示在页面上，目前列表项有普通，头像，圆头像，左缩略图和右缩略图几种展示方式，list下由列表项`wa-item`和它的子容器组成
+list 列表，用于将信息以列表的结构显示在页面上
 
-`<view class="wa-list">
+目前列表项有普通，头像，圆头像，左缩略图和右缩略图几种展示方式，list下由列表项wa-item和它的子容器组成
 
-    <view class="wa-item">item</view>
-
-    <view class="space"></view>
-
-    <view class="wa-item">item</view>
-
-    <view class="wa-item wa-item-ava">
-
-      <image class="item-img" src="/image/user.jpg"></image>
-
-      item-ava
-
-    </view>
-    <view class="wa-item wa-item-ava">
-
-      <image class="item-img-round" src="/image/user.jpg"></image>
-
-      item-ava
-
-    </view>
-    <view class="wa-item wa-item-thumbnail-left">
-
-      <image class="item-img" src="/image/user.jpg"></image>
-
-      item-thumbnail-left
-
-    </view>
-
-    <view class="wa-item wa-item-thumbnail-right">
-
-      <image class="item-img" src="/image/user.jpg"></image>
-
-      item-thumbnail-right
-
+    
+    <view class="wa-list">
+      <view class="wa-item">
+        item
+      </view>
+      <view class="space"></view>
+      <view class="wa-item">
+        item
+      </view>
+      <view class="wa-item wa-item-ava">
+        <image class="item-img" src="/image/user.jpg"></image>
+        item-ava
+      </view>
+      <view class="wa-item wa-item-ava">
+        <image class="item-img-round" src="/image/user.jpg"></image>
+        item-ava
+      </view>
+      <view class="wa-item wa-item-thumbnail-left">
+        <image class="item-img" src="/image/user.jpg"></image>
+        item-thumbnail-left
+      </view>
+      <view class="wa-item wa-item-thumbnail-right">
+        <image class="item-img" src="/image/user.jpg"></image>
+        item-thumbnail-right
+      </view>
     </view>
 
-  </view>`
+
+
