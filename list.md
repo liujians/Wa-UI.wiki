@@ -1,5 +1,5 @@
 `list` 列表，用于将信息以列表的结构显示在页面上，目前列表项有普通，头像，圆头像，左缩略图和右缩略图几种展示方式，list下由列表项`wa-item`和它的子容器组成
-``<view class="wa-list">
+`<view class="wa-list">
 
     <view class="wa-item">
 
@@ -47,4 +47,4 @@
 
     </view>
 
-  </view>``
+  </view>`
