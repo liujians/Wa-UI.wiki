@@ -1,6 +1,6 @@
 mark 用作提示信息 通常我们和background一起使用
 
-
+![mark](https://github.com/liujians/weapp-ui/blob/master/image/show/mark.png)
 
 	<view class="wa-list">
 	    <view class="wa-item">
