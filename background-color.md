@@ -1,6 +1,6 @@
 background 有六种颜色可供选择
 
-![button-color](https://github.com/liujians/weapp-ui/blob/master/image/show/button-color.png)
+![button-color](https://github.com/liujians/weapp-ui/blob/master/image/show/background-color.png)
 
 
     <view>
