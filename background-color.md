@@ -12,5 +12,12 @@ background 有六种颜色可供选择
 	    <view><button class="wa-button wa-warning">wa-button-warning</button></view>
 	    <view><button class="wa-button wa-danger">wa-button-danger</button></view>
 	    <view><button class="wa-button wa-dark">wa-button-dark</button></view>
+	    <view class="wa-list">
+	    <view class="wa-item wa-warning">warning</view>
+	    <view class="wa-item wa-danger">danger</view>
+	    <view class="wa-item wa-info">info</view>
+	    <view class="wa-item wa-success">success</view>
+	    <view class="wa-item wa-dark">dark</view>
+	    </view>
     </view>
 
