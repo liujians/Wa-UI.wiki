@@ -9,10 +9,11 @@ Welcome to the weapp-ui wiki!
 * [list](list)
 * [button](button)
 * [background-color](background-color)
-* [button-icon](button-icon)
+* [button-icon(暂停使用)](button-icon)
 * [input](input)
 * [grid](grid)
-* [icon](icon)
+* [grid-view](grid-view)
+* [icon(暂停使用)](icon)
 * [mark](mark)
 
 
